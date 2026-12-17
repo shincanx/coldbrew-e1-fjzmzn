@@ -1,0 +1,1 @@
+Bangun entry 1 bounty "The 3-Minute Barista: Cold Brew": resep cold brew concentrate <=180 char dengan gram kopi+air exact, grind cue, steep time, dilution ratio, dan 1 pro secret anti-bitter.
